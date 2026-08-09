@@ -1,0 +1,232 @@
+{
+  "version": 2,
+  "business": {
+    "name": "Test Business",
+    "name_en": "Test Business",
+    "site_lang": "en",
+    "available_langs": [
+      "en"
+    ],
+    "phone": "0501234567",
+    "phone_display": "050-123-4567",
+    "whatsapp": "972501234567",
+    "website": "",
+    "rating": 0,
+    "reviews_count": 0,
+    "address_he": "",
+    "address_en": "",
+    "category_he": "Restaurant",
+    "category_en": "Restaurant",
+    "maps_url": "",
+    "thumbnail": "",
+    "logo_emoji": "Utensils",
+    "geo": {
+      "latitude": 0,
+      "longitude": 0
+    },
+    "schema_type": "Restaurant",
+    "price_range": "moderate",
+    "source_url": "https://questionnaire.mutelai.com/d0dbda0df2b6",
+    "cache_key": "2502a1340fdf"
+  },
+  "editToken": "ada62c94c6de230471522a2482e08b06",
+  "hours": [],
+  "hidden_sections": [],
+  "design": {},
+  "sections": [
+    {
+      "id": "hero",
+      "variant": "C",
+      "visible": true,
+      "content": {
+        "badge": {
+          "he": "Precision-driven culinary expertise that sets the standard for dining excellence.",
+          "en": "Precision-driven culinary expertise that sets the standard for dining excellence."
+        },
+        "subtitle": {
+          "he": "Masterful preparation meets fresh ingredients in every plate we serve.",
+          "en": "Masterful preparation meets fresh ingredients in every plate we serve."
+        },
+        "available": {
+          "he": "Open now — reserve your table",
+          "en": "Open now — reserve your table"
+        }
+      }
+    },
+    {
+      "id": "services",
+      "variant": "F",
+      "visible": true,
+      "content": {
+        "title": {
+          "he": "What We Offer",
+          "en": "What We Offer"
+        },
+        "subtitle": {
+          "he": "Each service reflects our expertise in creating memorable dining moments.",
+          "en": "Each service reflects our expertise in creating memorable dining moments."
+        },
+        "cta": {
+          "he": "Reserve your experience",
+          "en": "Reserve your experience"
+        }
+      },
+      "items": [
+        {
+          "id": "1",
+          "icon": "ChefHat",
+          "title": {
+            "he": "Dining Experience",
+            "en": "Dining Experience"
+          },
+          "desc": {
+            "he": "Culinary creations crafted with precision and fresh ingredients. Each dish reflects our commitment to excellence in flavor and presentation.",
+            "en": "Culinary creations crafted with precision and fresh ingredients. Each dish reflects our commitment to excellence in flavor and presentation."
+          }
+        },
+        {
+          "id": "2",
+          "icon": "CookingPot",
+          "title": {
+            "he": "Kitchen Preparation",
+            "en": "Kitchen Preparation"
+          },
+          "desc": {
+            "he": "Our kitchen operates with meticulous attention to ingredient quality and technique. Every meal is prepared to order with dedication to your satisfaction.",
+            "en": "Our kitchen operates with meticulous attention to ingredient quality and technique. Every meal is prepared to order with dedication to your satisfaction."
+          }
+        },
+        {
+          "id": "3",
+          "icon": "Wine",
+          "title": {
+            "he": "Beverage Selection",
+            "en": "Beverage Selection"
+          },
+          "desc": {
+            "he": "Curated beverages chosen to complement your meal. From wine to craft selections, our offerings enhance the complete dining experience.",
+            "en": "Curated beverages chosen to complement your meal. From wine to craft selections, our offerings enhance the complete dining experience."
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "variant": "K",
+      "visible": true,
+      "content": {
+        "title": {
+          "he": "Make Your Reservation",
+          "en": "Make Your Reservation"
+        },
+        "subtitle": {
+          "he": "Reach out to secure your table or inquire about our current offerings.",
+          "en": "Reach out to secure your table or inquire about our current offerings."
+        },
+        "wa_hello": {
+          "he": "Hello, I'd like to make a reservation at Test Business.",
+          "en": "Hello, I'd like to make a reservation at Test Business."
+        }
+      }
+    },
+    {
+      "id": "about",
+      "variant": "B",
+      "visible": true,
+      "content": {
+        "title": {
+          "he": "Our Culinary Philosophy",
+          "en": "Our Culinary Philosophy"
+        },
+        "desc": {
+          "he": "Test Business represents a commitment to culinary mastery and meticulous ingredient selection. We approach every service with the precision and dedication that defines restaurant excellence, ensuring each guest experiences flavors and presentation crafted with care. Your meal is prepared with the same standards that have made us trusted in our field.",
+          "en": "Test Business represents a commitment to culinary mastery and meticulous ingredient selection. We approach every service with the precision and dedication that defines restaurant excellence, ensuring each guest experiences flavors and presentation crafted with care. Your meal is prepared with the same standards that have made us trusted in our field."
+        },
+        "years_value": {
+          "he": "",
+          "en": ""
+        }
+      }
+    },
+    {
+      "id": "location",
+      "variant": "",
+      "visible": true
+    },
+    {
+      "id": "pricing",
+      "variant": "",
+      "visible": false,
+      "items": []
+    },
+    {
+      "id": "faq",
+      "variant": "",
+      "visible": false,
+      "items": []
+    },
+    {
+      "id": "team",
+      "variant": "",
+      "visible": false,
+      "items": []
+    },
+    {
+      "id": "before_after",
+      "variant": "",
+      "visible": false,
+      "items": []
+    },
+    {
+      "id": "video",
+      "variant": "",
+      "visible": false,
+      "items": []
+    },
+    {
+      "id": "menu",
+      "variant": "B",
+      "visible": false,
+      "items": []
+    },
+    {
+      "id": "steps",
+      "variant": "",
+      "visible": false,
+      "items": []
+    },
+    {
+      "id": "stats",
+      "variant": "",
+      "visible": false,
+      "items": []
+    }
+  ],
+  "geo_summary": "Test Business is a restaurant dedicated to culinary excellence through meticulous ingredient selection and kitchen precision. Located and serving guests with a commitment to professional dining standards, the establishment prepares every meal to order with attention to flavor and presentation. The kitchen operates with the precision and care that defines restaurant mastery, ensuring consistent quality across all offerings. Ideal for diners seeking a thoughtfully prepared meal in a professional setting.",
+  "faq": [
+    {
+      "question": "What type of cuisine does Test Business serve?",
+      "answer": "We specialize in chef-crafted dining with fresh ingredients and meticulous preparation techniques. Our menu reflects our commitment to culinary excellence and flavor precision."
+    },
+    {
+      "question": "How do I make a reservation?",
+      "answer": "Contact us directly at 0501234567 to reserve your table. We accommodate parties of all sizes and welcome inquiries about our current offerings."
+    },
+    {
+      "question": "Do you accommodate dietary preferences?",
+      "answer": "Yes. We prepare meals to order with attention to ingredient quality. Contact us to discuss any dietary requirements or preferences."
+    },
+    {
+      "question": "What makes Test Business different from other restaurants?",
+      "answer": "Our kitchen operates with meticulous precision and dedication to ingredient selection. Every meal reflects our professional standards for flavor, presentation, and guest satisfaction."
+    },
+    {
+      "question": "Do you offer beverages?",
+      "answer": "We maintain a curated beverage selection chosen to complement your meal, from wine to craft options that enhance your dining experience."
+    },
+    {
+      "question": "Can I call to place an order or ask about the menu?",
+      "answer": "Absolutely. Call us at 0501234567 with any questions about our offerings, preparation methods, or to make a reservation."
+    }
+  ]
+}

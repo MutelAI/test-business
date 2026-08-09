@@ -1,0 +1,11 @@
+{
+  "primary_color": "red",
+  "secondary_color": "cyan",
+  "hero_gradient": "linear-gradient(135deg, rgb(127, 29, 29) 0%, rgb(153, 27, 27) 50%, rgb(120, 53, 15) 100%)",
+  "contact_gradient": "linear-gradient(135deg, rgb(153, 27, 27) 0%, rgb(7, 89, 133) 100%)",
+  "font_heading": "Playfair Display",
+  "font_body": "Source Sans 3",
+  "font_google_import": "Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600",
+  "brand_personality": "Authoritative, professional, culinary-focused, guest-centered",
+  "logo_emoji": "Utensils"
+}
